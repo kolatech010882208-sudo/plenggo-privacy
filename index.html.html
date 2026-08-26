@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlengGo - Privacy Policy (គោលការណ៍ឯកជនភាព)</title>
+  <meta name="description" content="Official Privacy Policy for PlengGo Universal Audio Player (com.plenggo.music) for Google Play Compliance">
+  <link rel="icon" type="image/png" href="/plenggo_official_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0c16;
+      --card-bg: rgba(16, 19, 35, 0.85);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --primary: #e11d48;
+      --primary-light: #fb7185;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --heading: #ffffff;
+      --emerald: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Kantumruy Pro', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 15, 29, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--card-border);
+      margin: 0 -16px 30px;
+      padding: 14px 20px;
+    }
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo-badge {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--heading);
+    }
+    .logo-img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #1e1b4b;
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.25);
+    }
+    .logo-title {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .badge {
+      font-size: 10px;
+      background: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-weight: 700;
+    }
+    .lang-btns {
+      display: flex;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 3px;
+      border-radius: 12px;
+      border: 1px solid var(--card-border);
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .hero-card {
+      background: linear-gradient(135deg, #13162a 0%, #0f1220 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(225, 29, 72, 0.15);
+      color: var(--primary-light);
+      border: 1px solid rgba(225, 29, 72, 0.3);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--heading);
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+    .hero-desc {
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .meta-bar {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .meta-bar strong { color: #f1f5f9; }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--heading);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    p { font-size: 14px; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    li { margin-bottom: 8px; }
+    .highlight-box {
+      background: rgba(225, 29, 72, 0.08);
+      border: 1px solid rgba(225, 29, 72, 0.2);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: #fecdd3;
+      margin-top: 10px;
+    }
+    .contact-card {
+      background: linear-gradient(135deg, rgba(225, 29, 72, 0.12) 0%, rgba(99, 102, 241, 0.12) 100%);
+      border: 1px solid rgba(225, 29, 72, 0.3);
+    }
+    a { color: var(--primary-light); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--card-border);
+    }
+  </style>
+<script src="/_aistudio-iframe.js?v=2f1c016a"></script></head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo-badge">
+        <img src="/plenggo_official_logo.png" alt="PlengGo Logo" class="logo-img" onerror="this.src='/plenggo_official_logo.png'">
+        <div>
+          <div class="logo-title">
+            <span>PlengGo</span>
+            <span class="badge">Official</span>
+          </div>
+          <div style="font-size: 11px; color: var(--text-muted);">Privacy Policy (គោលការណ៍ឯកជនភាព)</div>
+        </div>
+      </a>
+      <div class="lang-btns">
+        <button type="button" class="lang-btn active" onclick="switchLang('km')">ខ្មែរ</button>
+        <button type="button" class="lang-btn" onclick="switchLang('en')">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <div class="hero-card">
+      <div class="hero-eyebrow">
+        <span>🛡️ គោលការណ៍ឯកជនភាពផ្លូវការ (Google Play Ready)</span>
+      </div>
+      <h1 id="hero-title">គោលការណ៍ឯកជនភាពសម្រាប់កម្មវិធី PlengGo</h1>
+      <p class="hero-desc" id="hero-desc">
+        PlengGo (Package ID: com.plenggo.music) ប្តេជ្ញាចិត្តយ៉ាងម៉ឺងម៉ាត់ក្នុងការការពារឯកជនភាព និងសុវត្ថិភាពទិន្នន័យរបស់អ្នកប្រើប្រាស់។ ឯកសារនេះពន្យល់លម្អិតអំពីរបៀបដែលយើងប្រមូល ប្រើប្រាស់ និងការពារទិន្នន័យរបស់អ្នក ស្របតាមគោលការណ៍របស់ Google Play Developer Policy និងច្បាប់ការពារទិន្នន័យអន្តរជាតិ។
+      </p>
+      <div class="meta-bar">
+        <div><strong>App Name:</strong> PlengGo</div>
+        <div><strong>Package Name / Application ID:</strong> com.plenggo.music</div>
+        <div><strong>Last Updated:</strong> ថ្ងៃទី 26 ខែសីហា ឆ្នាំ 2026</div>
+      </div>
+    </div>
+
+    <!-- KHMER CONTENT -->
+    <div id="content-km">
+      <div class="card">
+        <h2>👁️ ១. ទិន្នន័យដែល PlengGo ប្រមូល (Data Collection)</h2>
+        <p>PlengGo ប្រមូលទិន្នន័យតិចតួចបំផុតដែលចាំបាច់សម្រាប់ដំណើរការចាក់ចម្រៀង និងផ្ដល់បទពិសោធន៍ផ្ទាល់ខ្លួន៖</p>
+        <ul>
+          <li><strong>ព័ត៌មានគណនី (ស្រេចចិត្ត):</strong> ប្រសិនបើអ្នកបង្កើតគណនី យើងរក្សាទុក <em>ឈ្មោះគណនី (Username), ឈ្មោះបង្ហាញ (Display Name),</em> និង <em>ពាក្យសម្ងាត់ដែលបាន Hash/Encrypt</em>។ អ្នកអាចប្រើប្រាស់កម្មវិធីក្នុងនាមជា <strong>ភ្ញៀវ (Guest)</strong> ដោយមិនចាំបាច់ចុះឈ្មោះក៏បាន។</li>
+          <li><strong>ទិន្នន័យចំណូលចិត្តតន្ត្រី (User Preferences):</strong> បញ្ជីចម្រៀងផ្ទាល់ខ្លួន (Playlists), បទចម្រៀងដែលបានចុច Like (Favorites), និងប្រវត្តិស្តាប់ (Listening History) ដើម្បីឱ្យអ្នកអាចបន្តស្តាប់បទដែលអ្នកចូលចិត្តបានងាយស្រួល។</li>
+          <li><strong>ទិន្នន័យចាក់ក្រៅបណ្ដាញ (Offline Audio Cache):</strong> ឯកសារចម្រៀងដែលអ្នកបានទាញយក (Download) ត្រូវបានរក្សាទុកនៅលើឧបករណ៍ផ្ទាល់ខ្លួនរបស់អ្នក (Local Storage / IndexedDB) មិនត្រូវបានបញ្ជូនទៅ Server ខាងក្រៅឡើយ។</li>
+          <li><strong>ទិន្នន័យបច្ចេកទេស & Diagnostic:</strong> ព័ត៌មានកំហុសបច្ចេកទេស (Crash Logs/Errors) អនាមិកដើម្បីជួយក្រុមបច្ចេកទេសកែលម្អគុណភាពកម្មវិធី។</li>
+        </ul>
+        <div class="highlight-box">
+          🚫 <strong>សំខាន់៖</strong> PlengGo <strong>មិនប្រមូល</strong> លេខទូរស័ព្ទ, ទីតាំងជាក់ស្តែង (GPS Location), ទំនាក់ទំនងក្នុងទូរស័ព្ទ (Contacts), មីក្រូហ្វូន ឬរូបថតឯកជនរបស់អ្នកឡើយ។
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>✨ ២. គោលបំណងនៃការប្រើប្រាស់ទិន្នន័យ (Use of Data)</h2>
+        <ul>
+          <li>ដំណើរការចាក់សំឡេង (Audio Playback) ទាំងពេលបើកកម្មវិធី និងពេលបិទអេក្រង់ (Lock Screen / Background Mode)។</li>
+          <li>រក្សាទុក និង Sync បញ្ជីចម្រៀង Playlist និង Favorites នៅពេលអ្នកផ្លាស់ប្តូរឧបករណ៍ ឬចូលគណនីរបស់អ្នក។</li>
+          <li>ផ្តល់សេវាកម្មទាញយកចម្រៀងទុកស្តាប់ដោយគ្មានអ៊ីនធឺណិត (Offline Mode)។</li>
+          <li>វិភាគកំហុសបច្ចេកទេស (Troubleshooting) និងពង្រឹងសុវត្ថិភាពកម្មវិធី។</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🔒 ៣. ការរក្សាទុក និងសុវត្ថិភាពទិន្នន័យ (Data Storage & Security)</h2>
+        <ul>
+          <li>រាល់ទិន្នន័យដែលបញ្ជូនរវាង App និង Server ត្រូវបានការពារដោយការអ៊ិនគ្រីបកម្រិតខ្ពស់ <strong>HTTPS / TLS Encryption 100%</strong>។</li>
+          <li>ពាក្យសម្ងាត់ត្រូវបាន Encrypt ដោយប្រព័ន្ធការពារ Cryptographic Hashing មុនពេលរក្សាទុកក្នុង Database (គ្មាននរណាម្នាក់អាចមើលឃើញពាក្យសម្ងាត់ពិតរបស់អ្នកបានឡើយ)។</li>
+          <li>ទិន្នន័យ Offline ស្ថិតនៅលើឧបករណ៍របស់អ្នកផ្ទាល់ ហើយអ្នកអាចលុបសម្អាត Cache បានគ្រប់ពេលក្នុងទំព័រ Settings។</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>📻 ៤. សេវាកម្មភាគីទីបី និងការផ្សាយពាណិជ្ជកម្ម (Third-Party Services & Ads)</h2>
+        <p>ដើម្បីដំណើរការមុខងារចាក់ចម្រៀង និងគាំទ្រការអភិវឌ្ឍកម្មវិធី PlengGo អាចភ្ជាប់ជាមួយសេវាកម្មភាគីទីបីដូចខាងក្រោម៖</p>
+        <ul>
+          <li><strong>Google AdMob:</strong> កម្មវិធីអាចបង្ហាញផ្ទាំងពាណិជ្ជកម្ម (Banner / Interstitial / Rewarded Ads) ពី Google AdMob។ Google អាចប្រើប្រាស់ Advertising ID អនាមិកដើម្បីបង្ហាញពាណិជ្ជកម្មសមស្របតាមគោលការណ៍ Google Play Services។</li>
+          <li><strong>Media Sources & Stream APIs:</strong> កម្មវិធីទាញយកទិន្នន័យសំឡេង និង Metadata សាធារណៈពីប្រភពដែលអ្នកប្រើប្រាស់បានបញ្ចូល (ដូចជា YouTube, TikTok, Facebook សាធារណៈ) ដោយអនុលោមតាមលក្ខខណ្ឌសេវាកម្ម។</li>
+          <li><strong>Google Cloud & Firebase Services:</strong> ប្រើសម្រាប់ហេដ្ឋារចនាសម្ព័ន្ធ Cloud Database និង Hosting ដ៏មានសុវត្ថិភាព។</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🗑️ ៥. សិទ្ធិរបស់អ្នកប្រើប្រាស់ និងការលុបទិន្នន័យ (User Rights & Data Deletion)</h2>
+        <p>អ្នកមានសិទ្ធិពេញលេញលើទិន្នន័យផ្ទាល់ខ្លួនរបស់អ្នក៖</p>
+        <ul>
+          <li><strong>ការលុប Playlists / Favorites / History:</strong> អ្នកអាចលុបបទចម្រៀង ឬប្រវត្តិស្តាប់បានភ្លាមៗតាមរយៈប៊ូតុងនៅក្នុង App។</li>
+          <li><strong>ការលុបគណនី និងទិន្នន័យទាំងស្រុង (Account Deletion):</strong> អ្នកអាចស្នើសុំលុបគណនី និងទិន្នន័យទាំងអស់ដែលជាប់ទាក់ទងដោយចុចប៊ូតុង <em>«លុបគណនី / Delete Account»</em> នៅក្នុង Profile ឬផ្ញើអ៊ីមែលមកកាន់ក្រុមការងាររបស់យើង។ ទិន្នន័យរបស់អ្នកនឹងត្រូវបានលុបចេញពី Database ជាអចិន្ត្រៃយ៍ក្នុងរយៈពេល ៤៨ ម៉ោង។</li>
+          <li><strong>ការសម្អាតទិន្នន័យ Offline:</strong> អ្នកអាចលុបបទចម្រៀងដែលបានទាញយកទាំងអស់បានគ្រប់ពេលនៅក្នុងផ្ទាំង Downloads/Storage។</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>👶 ៦. ឯកជនភាពកុមារ (Children's Privacy)</h2>
+        <p>PlengGo មិនប្រមូលព័ត៌មានផ្ទាល់ខ្លួនដែលអាចកំណត់អត្តសញ្ញាណកុមារអាយុក្រោម ១៣ ឆ្នាំដោយចេតនានោះទេ។ ប្រសិនបើអ្នកជាអាណាព្យាបាល ហើយដឹងថាកូនរបស់អ្នកបានផ្តល់ព័ត៌មានផ្ទាល់ខ្លួនដល់យើង សូមទាក់ទងមកយើងដើម្បីយើងលុបព័ត៌មាននោះចេញភ្លាមៗ។</p>
+      </div>
+
+      <div class="card contact-card">
+        <h2>📧 ៧. ព័ត៌មានទំនាក់ទំនង (Contact Information)</h2>
+        <p>ប្រសិនបើអ្នកមានសំណួរ កង្វល់ ឬសំណើសុំលុបទិន្នន័យ សូមទាក់ទងមកកាន់អ្នកអភិវឌ្ឍន៍ផ្លូវការរបស់ PlengGo៖</p>
+        <ul style="list-style: none; padding-left: 0;">
+          <li>📧 <strong>Email:</strong> <a href="mailto:kolatech010882208@gmail.com">kolatech010882208@gmail.com</a></li>
+          <li>🌐 <strong>Application:</strong> PlengGo (Universal Audio Player)</li>
+          <li>📦 <strong>Package ID:</strong> com.plenggo.music</li>
+          <li>🏢 <strong>Developer:</strong> PlengGo Studio / KolaTech</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ENGLISH CONTENT -->
+    <div id="content-en" style="display: none;">
+      <div class="card">
+        <h2>👁️ 1. Information We Collect</h2>
+        <p>PlengGo collects minimal data strictly necessary to provide seamless audio streaming, background playback, and personalized playlists:</p>
+        <ul>
+          <li><strong>Account Information (Optional):</strong> If you choose to create an account, we securely store your <em>Username, Display Name, and Cryptographically Hashed Password</em>. You may also use PlengGo fully as a <strong>Guest</strong> without signing in.</li>
+          <li><strong>Music Preferences & Playlists:</strong> Custom user playlists, liked songs (Favorites), and play history to allow smooth continuation of your music across sessions.</li>
+          <li><strong>Offline Audio Cache:</strong> Tracks you choose to cache/download for offline playback are stored locally on your device (IndexedDB / Local Storage) and are not transmitted to external servers.</li>
+          <li><strong>Diagnostics & Performance Logs:</strong> Anonymous crash reports and error logs to assist our engineering team in resolving bugs.</li>
+        </ul>
+        <div class="highlight-box">
+          🚫 <strong>Important:</strong> PlengGo <strong>DOES NOT</strong> collect your phone number, real-time GPS location, contacts, microphone recordings, or private photo libraries.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>✨ 2. How We Use Data</h2>
+        <ul>
+          <li>Provide audio playback in both foreground and locked-screen background modes.</li>
+          <li>Sync your custom playlists, history, and favorite tracks when you log in across devices.</li>
+          <li>Enable offline listening by storing requested audio blobs on your local device.</li>
+          <li>Diagnose technical issues, prevent abuse, and optimize streaming performance.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🔒 3. Storage & Security</h2>
+        <ul>
+          <li>All communication between the application and our servers is secured using <strong>100% HTTPS / TLS 1.3 encryption</strong>.</li>
+          <li>Passwords are securely hashed using modern cryptographic algorithms before being stored in the database.</li>
+          <li>Offline audio cache resides solely within your browser sandbox / device storage and can be wiped anytime from settings.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>📻 4. Third-Party Services & Advertising</h2>
+        <ul>
+          <li><strong>Google AdMob:</strong> The application may display banner, interstitial, or rewarded advertisements served by Google AdMob in accordance with Google Play Developer content policies.</li>
+          <li><strong>Media Sources & Public Endpoints:</strong> Audio streams and metadata are retrieved from publicly accessible web endpoints and user-provided links.</li>
+          <li><strong>Google Cloud Platform:</strong> Utilized for secure cloud database hosting and server infrastructure.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🗑️ 5. User Rights & Data Deletion</h2>
+        <p>You have full control over your personal data:</p>
+        <ul>
+          <li><strong>Delete Playlists & History:</strong> You can delete any track, playlist, or history log directly within the app interface.</li>
+          <li><strong>Complete Account Deletion:</strong> You can permanently delete your account and all associated server-side data by clicking <em>«Delete Account»</em> in your profile settings or by sending an email request to our support team. Data is purged within 48 hours.</li>
+          <li><strong>Clear Offline Cache:</strong> You can clear all cached audio files anytime via the Downloads tab.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>👶 6. Children's Privacy</h2>
+        <p>PlengGo does not knowingly collect or solicit personal information from children under the age of 13. If you believe that a child has provided us with personal data, please contact us immediately to have it deleted.</p>
+      </div>
+
+      <div class="card contact-card">
+        <h2>📧 7. Contact Information</h2>
+        <p>If you have questions, feedback, or data privacy requests regarding PlengGo, please reach out to:</p>
+        <ul style="list-style: none; padding-left: 0;">
+          <li>📧 <strong>Email:</strong> <a href="mailto:kolatech010882208@gmail.com">kolatech010882208@gmail.com</a></li>
+          <li>🌐 <strong>Application:</strong> PlengGo (Universal Audio Player)</li>
+          <li>📦 <strong>Package ID:</strong> com.plenggo.music</li>
+          <li>🏢 <strong>Developer:</strong> PlengGo Studio / KolaTech</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 PlengGo (com.plenggo.music). All rights reserved. Designed for Google Play Compliance.</p>
+    </footer>
+  </main>
+
+  <script>
+    function switchLang(lang) {
+      const kmDiv = document.getElementById('content-km');
+      const enDiv = document.getElementById('content-en');
+      const btns = document.querySelectorAll('.lang-btn');
+      const title = document.getElementById('hero-title');
+      const desc = document.getElementById('hero-desc');
+
+      btns.forEach(b => b.classList.remove('active'));
+
+      if (lang === 'km') {
+        kmDiv.style.display = 'block';
+        enDiv.style.display = 'none';
+        btns[0].classList.add('active');
+        title.innerText = 'គោលការណ៍ឯកជនភាពសម្រាប់កម្មវិធី PlengGo';
+        desc.innerText = 'PlengGo (Package ID: com.plenggo.music) ប្តេជ្ញាចិត្តយ៉ាងម៉ឺងម៉ាត់ក្នុងការការពារឯកជនភាព និងសុវត្ថិភាពទិន្នន័យរបស់អ្នកប្រើប្រាស់។ ឯកសារនេះពន្យល់លម្អិតអំពីរបៀបដែលយើងប្រមូល ប្រើប្រាស់ និងការពារទិន្នន័យរបស់អ្នក ស្របតាមគោលការណ៍របស់ Google Play Developer Policy និងច្បាប់ការពារទិន្នន័យអន្តរជាតិ។';
+      } else {
+        kmDiv.style.display = 'none';
+        enDiv.style.display = 'block';
+        btns[1].classList.add('active');
+        title.innerText = 'Privacy Policy for PlengGo Universal Audio Player';
+        desc.innerText = 'PlengGo (Package ID: com.plenggo.music) is firmly committed to protecting your privacy and security. This Privacy Policy outlines what information we collect, how it is used, and how you can manage or delete your data in compliance with Google Play Developer Policies and global standards.';
+      }
+    }
+  </script>
+</body>
+</html>
